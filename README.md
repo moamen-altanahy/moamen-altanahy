@@ -1,8 +1,15 @@
 # Moamen Altanahy
 
-Business Information Systems student at Misr Higher Institute for Commerce and Computers, Mansoura, Egypt (started 2024, expected graduation 2028 — degree in progress), with about 2.5 years of project experience. I build accounting and business systems and the backend/data tools behind them.
+Business Information Systems (BIS) student, 2024–2028 (degree in progress), at Misr Higher Institute for Commerce and Computers. Based in **Samannoud, Egypt (Remote)**.
+
+I build accounting/ERP systems and the backend and data tools behind them. My portfolio has **22 live projects**. My experience so far is project-based — I am a student, and I do not present this as client or employed work.
 
 **Portfolio:** https://moamen-altanahy.github.io/
+
+## Availability
+
+- Remote, up to **30 hours/week**
+- **Written/voice interviews only**
 
 ## What I work on
 
@@ -13,15 +20,22 @@ Business Information Systems student at Misr Higher Institute for Commerce and C
 
 ## Featured projects
 
-- [erp-sales-purchasing-accounting](https://github.com/moamen-altanahy/erp-sales-purchasing-accounting) — multi-company ERP: sales, purchasing, inventory, double-entry accounting (NestJS, PostgreSQL, Redis, React)
-- [hisabati-pro](https://github.com/moamen-altanahy/hisabati-pro) — bookkeeping app with VAT, invoices and trial balance (FastAPI + Postgres)
-- [daftar](https://github.com/moamen-altanahy/daftar) — store accounting: double-entry ledger, trial balance and financial statements (FastAPI + Postgres)
-- [django-orders-bookings-api](https://github.com/moamen-altanahy/django-orders-bookings-api) — Django REST API with role-based permissions, Celery notifications and rate limiting
-- [receivables-aging](https://github.com/moamen-altanahy/receivables-aging) — receivables aging buckets and collection priorities (FastAPI + Postgres)
-- [online-retail-sales-analysis](https://github.com/moamen-altanahy/online-retail-sales-analysis) — RFM and cohort analysis on UCI Online Retail II (Python + dashboard)
+1. **[erp-sales-purchasing-accounting](https://github.com/moamen-altanahy/erp-sales-purchasing-accounting)** — multi-company ERP with journal posting, accounting periods and trial balance. [Case study](https://moamen-altanahy.github.io/case-studies/erp-sales-purchasing-accounting.html) · [Live demo](https://erp-accounting.vercel.app)
+2. **[daftar](https://github.com/moamen-altanahy/daftar)** — Arabic small-store accounting (double-entry ledger, trial balance, inventory, reports). [Guided demo](https://daftar-murex-xi.vercel.app) · [Walkthrough video](https://github.com/moamen-altanahy/daftar/blob/main/docs/walkthrough-video.mp4)
+3. **[hisabati-pro](https://github.com/moamen-altanahy/hisabati-pro)** — Arabic multi-company accounting SaaS (FastAPI, PostgreSQL, Alembic, React, Docker).
+4. **[django-orders-bookings-api](https://github.com/moamen-altanahy/django-orders-bookings-api)** — Django REST API with Celery, Redis, JWT and drf-spectacular.
+5. **[online-retail-sales-analysis](https://github.com/moamen-altanahy/online-retail-sales-analysis)** — Python (pandas) and Power BI analysis with a published PDF report.
 
-## Availability
+## Tech stack
 
-Based in Egypt, working remotely, available up to 30 hours/week alongside my studies for freelance projects and remote roles in accounting systems, backend development and data analysis. I am early in my professional career — no regular freelance clients or company job yet — and the projects above show what I can build.
+Python, SQL, TypeScript, JavaScript, Django, FastAPI, NestJS, React, Next.js, PostgreSQL, Redis, Celery, Docker, Power BI, Excel, QuickBooks
 
-Languages: Arabic (native), English (B2).
+## Currently
+
+- Studying Business Information Systems (2024–2028) and building accounting/ERP, backend and data projects
+- Available remotely up to 30 hours/week; written/voice interviews only
+
+## Contact
+
+- Portfolio: https://moamen-altanahy.github.io/
+- GitHub: https://github.com/moamen-altanahy
