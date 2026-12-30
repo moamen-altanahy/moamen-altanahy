@@ -4,7 +4,7 @@
 Business Information Systems (BIS) student, 2024–2028 (degree in progress), at Misr Higher Institute for Commerce and Computers. Based in **Samannoud, Egypt (Remote)**.
 
 
-I build accounting/ERP systems and the backend and data tools behind them. My portfolio has **24 live projects**. My experience so far is project-based — I am a student, and I do not present this as client or employed work.
+I build accounting/ERP systems and the backend and data tools behind them. My portfolio has **29 live projects**. My experience so far is project-based — I am a student, and I do not present this as client or employed work.
 
 
 **Portfolio:** https://moamen-altanahy.github.io/
